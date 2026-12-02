@@ -1,21 +1,39 @@
-### Hi there 👋
+<!-- Cabeçalho animado inspirado em https://github.com/httpshani -->
+<p align="center">
+  <img src="./assets/johnny-header-v5.svg" width="100%" alt="johnny — Não tenho todas as respostas. Tenho vontade de as encontrar. 🚀" />
+</p>
 
-- 🔭 I’m currently working on learning python by myself.
-- 🌱 I’m currently learning a lot... you can see here.
-- 💬 Ask me about whatever you want.
-- 📫 How to reach me: On any of my social media.
-- ⚡ Fun fact: I am a gamer to, what a coicidence.
-<div align="center">
+<p align="center"><strong>💻 Desenvolvimento · 🎨 Design · 🎮 Gaming</strong><br /><sub>Não tenho todas as respostas. Tenho vontade de as encontrar. 🚀</sub></p>
+
+<p align="center">🧭 <a href="https://johnny-portfolio.pages.dev/">Explorar o portfólio</a> · 💼 <a href="https://github.com/Johnnyzao/LusoFolio">Conhecer o LusoFolio</a></p>
+
+---
+
+<p align="center">
+  <a href="https://johnny-portfolio.pages.dev/"><img src="https://img.shields.io/badge/WEBSITE-johnny--portfolio.pages.dev-4C8DFF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=05070f" alt="Website pessoal" /></a>
+  <a href="https://discord.gg/9mQQKEFd"><img src="https://img.shields.io/badge/DISCORD-entrar-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=05070f" alt="Discord" /></a>
+  <a href="https://steamcommunity.com/id/lil_johnnyzao/"><img src="https://img.shields.io/badge/STEAM-perfil-66C0F4?style=for-the-badge&amp;logo=steam&amp;logoColor=white&amp;labelColor=05070f" alt="Perfil Steam do Johnny" /></a>
+</p>
+
+---
+
+<p align="center">
   <a href="https://github.com/Johnnyzao">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Johnnyzao&show_icons=true&theme=merko&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Johnnyzao&layout=compact&langs_count=7&theme=merko"/>
-</div>
-<div style="display: inline_block"><br>
-  <img align="center" alt="Rafa-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Rafa-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="center" alt="Rafa-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Rafa-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Rafa-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Rafa-Csharp" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg">
-</div>
-  
+    <img height="180" src="https://github-stats-extended.vercel.app/api?username=Johnnyzao&amp;show_icons=true&amp;bg_color=0A0E16&amp;title_color=4C8DFF&amp;text_color=8B9BB4&amp;icon_color=4C8DFF&amp;border_color=1E2735&amp;ring_color=4C8DFF&amp;include_all_commits=true&amp;count_private=true" alt="Johnny's GitHub Stats" />
+    <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Johnnyzao&amp;layout=compact&amp;langs_count=7&amp;bg_color=0A0E16&amp;title_color=4C8DFF&amp;text_color=8B9BB4&amp;icon_color=4C8DFF&amp;border_color=1E2735&amp;ring_color=4C8DFF" alt="Most Used Languages" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,react,html,css,python,cs&amp;theme=dark&amp;perline=6" alt="JavaScript, React, HTML, CSS, Python e C#" />
+</p>
+
+---
+
+<p align="center">
+  <a href="https://discord.com/users/327064703689949185"><img src="./assets/discord-codex.svg" width="38%" align="top" alt="Perfil Discord do Johnny — atividade simulada: Codex, Working" /></a>
+  <a href="https://steamcommunity.com/id/lil_johnnyzao/"><img src="https://github-readme-steam-card.vercel.app/status/?steamid=76561198182267513&amp;show_in_game_bg=true" width="46%" align="top" alt="Estado Steam do Johnnyzao" /></a>
+</p>
+<p align="center">
+  <sub>johnny. ⚡ ©2026</sub>
+</p>
