@@ -66,8 +66,8 @@ text{font-family:JB,ui-monospace,Menlo,Consolas,monospace;font-size:20px;fill:#E
 <text x="48" y="336" class="p f" style="animation-delay:2.9s">~$</text>
 <text x="96" y="336" clip-path="url(#c2)">git log --graph --oneline</text>
 <path class="ln" d="M66 378 V498" stroke="#4C8DFF" stroke-opacity=".35" stroke-width="1.5"/>
-<g class="f sl" style="animation-delay:4.20s"><circle cx="66" cy="378" r="9" fill="#4C8DFF" opacity=".18"/><circle cx="66" cy="378" r="5" fill="#4C8DFF"/><text x="96" y="384"><tspan class="h">a1f9c2e</tspan> <tspan class="hd">(HEAD -&gt; main)</tspan> <tspan class="nm">Unknown</tspan> <tspan class="r">- vibe engineering</tspan></text></g>
-<g class="f sl" style="animation-delay:4.38s"><circle cx="66" cy="418" r="5" fill="#0A0E16" stroke="#4C8DFF" stroke-width="1.5"/><text x="96" y="424"><tspan class="h">7d3b1e0</tspan> <tspan class="nm">Unknown</tspan> <tspan class="r">- vibe coding</tspan></text></g>
+<g class="f sl" style="animation-delay:4.20s"><circle cx="66" cy="378" r="9" fill="#4C8DFF" opacity=".18"/><circle cx="66" cy="378" r="5" fill="#4C8DFF"/><text x="96" y="384"><tspan class="h">a1f9c2e</tspan> <tspan class="hd">(HEAD -&gt; main)</tspan> <tspan class="nm">Unknown</tspan> <tspan class="r">- vibe engineer</tspan></text></g>
+<g class="f sl" style="animation-delay:4.38s"><circle cx="66" cy="418" r="5" fill="#0A0E16" stroke="#4C8DFF" stroke-width="1.5"/><text x="96" y="424"><tspan class="h">7d3b1e0</tspan> <tspan class="nm">Unknown</tspan> <tspan class="r">- vibe coder</tspan></text></g>
 <g class="f sl" style="animation-delay:4.56s"><circle cx="66" cy="458" r="5" fill="#0A0E16" stroke="#4C8DFF" stroke-width="1.5"/><text x="96" y="464"><tspan class="h">3c8e5a1</tspan> <tspan class="nm">Unknown</tspan> <tspan class="r">- junior software engineer</tspan></text></g>
 <g class="f sl" style="animation-delay:4.74s"><circle cx="66" cy="498" r="5" fill="#0A0E16" stroke="#4C8DFF" stroke-width="1.5"/><text x="96" y="504"><tspan class="h">0b2f4d9</tspan> <tspan class="nm">Unknown</tspan> <tspan class="r">- fullstack developer</tspan></text></g>
 <!-- prompt final -->
