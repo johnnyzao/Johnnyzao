@@ -9,6 +9,13 @@
 
 ---
 
+<h3 align="center">BitBuddies</h3>
+
+<p align="center">Um escritório em pixel art para veres os teus agentes de código a trabalhar.<br />
+<a href="https://johnnyzao.github.io/bitbuddies/">Ver o site</a> · <a href="https://johnnyzao.github.io/bitbuddies/demo/?mock=1">Experimentar no navegador ↗</a></p>
+
+---
+
 <p align="center">
   <a href="https://johnny-portfolio.pages.dev/"><img src="https://img.shields.io/badge/WEBSITE-johnny--portfolio.pages.dev-4C8DFF?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white&amp;labelColor=05070f" alt="Website pessoal" /></a>
   <a href="https://discord.gg/9mQQKEFd"><img src="https://img.shields.io/badge/DISCORD-entrar-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white&amp;labelColor=05070f" alt="Discord" /></a>
