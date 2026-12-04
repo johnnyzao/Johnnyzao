@@ -5,7 +5,7 @@
 
 <p align="center"><strong>💻 Desenvolvimento · 🎨 Design · 🎮 Gaming</strong><br /><sub>Não tenho todas as respostas. Tenho vontade de as encontrar. 🚀</sub></p>
 
-<p align="center">🧭 <a href="https://johnny-portfolio.pages.dev/">Explorar o portfólio</a> · 💼 <a href="https://github.com/Johnnyzao/LusoFolio">Conhecer o LusoFolio</a> · <a href="https://johnnyzao.github.io/bitbuddies/demo/?mock=1">Experimentar o BitBuddies 🕹️</a></p>
+<p align="center">🧭 <a href="https://johnny-portfolio.pages.dev/">Explorar o portfólio</a> · 💼 <a href="https://github.com/Johnnyzao/LusoFolio">Conhecer o LusoFolio</a> · 🕹️ <a href="https://johnnyzao.github.io/bitbuddies/demo/?mock=1">Experimentar o BitBuddies</a></p>
 
 ---
 
