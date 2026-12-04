@@ -11,6 +11,15 @@
 
 <h3 align="center">BitBuddies</h3>
 
+<p align="center">
+  <a href="https://johnnyzao.github.io/bitbuddies/">
+    <picture>
+      <source media="(prefers-reduced-motion: no-preference)" srcset="https://raw.githubusercontent.com/johnnyzao/bitbuddies/590b1aa6b3960a24f5323ce95132dde2b78bd697/docs/images/turno-da-noite.gif" />
+      <img src="https://raw.githubusercontent.com/johnnyzao/bitbuddies/590b1aa6b3960a24f5323ce95132dde2b78bd697/docs/images/turno-da-noite.png" width="440" alt="Os dois bits testam um circuito numa oficina em pixel art." />
+    </picture>
+  </a>
+</p>
+
 <p align="center">Um escritório em pixel art para veres os teus agentes de código a trabalhar.<br />
 <a href="https://johnnyzao.github.io/bitbuddies/">Ver o site</a> · <a href="https://johnnyzao.github.io/bitbuddies/demo/?mock=1">Experimentar no navegador ↗</a></p>
 
